@@ -1,0 +1,56 @@
+[
+    {
+        "nombre": "Gabinete Mid Tower X-Micro Invictus Core 5\" Lcd 3 Fan Argb Blanco",
+        "cantidad": "1",
+        "garantia": 12,
+        "codigo": "16781"
+    },
+    {
+        "nombre": "Motherboard AM4 - Msi A520M-A PRO",
+        "cantidad": "1",
+        "garantia": 12,
+        "codigo": "19405"
+    },
+    {
+        "nombre": "Procesador Amd Ryzen 7 5700X 4.6 Ghz - AM4 (Sin Cooler)",
+        "cantidad": "1",
+        "garantia": 36,
+        "codigo": "24363"
+    },
+    {
+        "nombre": "Memoria Ram DDR4 - 8Gb 3200 Mhz X-Micro Value",
+        "cantidad": "2",
+        "garantia": 12,
+        "codigo": "27480"
+    },
+    {
+        "nombre": "Disco Solido Ssd 1Tb Aimerican Immortality",
+        "cantidad": "1",
+        "garantia": 12,
+        "codigo": "33798"
+    },
+    {
+        "nombre": "Placa De Video GeForce RTX 5060 Ti 8Gb Msi Ventus 2X Oc Plus",
+        "cantidad": "1",
+        "garantia": 12,
+        "codigo": "39807"
+    },
+    {
+        "nombre": "Fuente X-Micro 600W 80 Plus Smart White",
+        "cantidad": "1",
+        "garantia": 12,
+        "codigo": "67785"
+    },
+    {
+        "nombre": "Cooler Cpu Cooler Master Hyper 212 3DHP Argb Negro150W",
+        "cantidad": "1",
+        "garantia": 12,
+        "codigo": "70408"
+    },
+    {
+        "nombre": "Armado de Pc",
+        "cantidad": "1",
+        "garantia": 0,
+        "codigo": "71140"
+    }
+]
